@@ -1,0 +1,147 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+
+header {
+    display: grid;
+    grid-template-columns: 200px auto;
+}
+
+
+.left-box {
+    background:blue;
+    color: white;
+    padding: 22px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.right-box {
+    background: red;
+    padding: 25px 40px;
+}
+
+.right-box nav a {
+    margin-right: 30px;
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+
+.hero {
+    background: url("https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=1400&q=60")
+        center/cover no-repeat;
+    height: 70vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-shadow: 1px 1px 3px black;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 20px;
+}
+
+
+.about-section {
+    padding: 50px;
+    background: lightblue;
+    color: white;
+}
+
+.about-section h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.about-text p {
+    margin-bottom: 20px;
+    line-height: 1.7;
+    font-size: 17px;
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+
+.lower-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+
+.offer-box {
+    background: lightgreen;
+    padding: 40px 20px;
+    text-align: center;
+    border-radius: 8px;
+    color: black;
+}
+
+.offer-box h3 {
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+.offer-box button {
+    padding: 12px 20px;
+    border: none;
+    font-size: 16px;
+    background: cornflowerblue;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+
+.why-box {
+    background:cyan;
+    padding: 40px 20px;
+    border-radius: 8px;
+    color: white;
+}
+
+.why-box h3 {
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+.why-box ul li {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+@media(max-width: 800px) {
+    .about-grid,
+    .lower-grid {
+        grid-template-columns: 1fr;
+    }
+
+    header {
+        grid-template-columns: 1fr;
+    }
+}
